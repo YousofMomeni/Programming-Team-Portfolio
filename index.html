@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1 Group</title>
+  <script src="browser@4"></script>
+</head>
+
+<body class="bg-[#05141d] min-h-screen flex flex-col items-center justify-center relative overflow-hidden text-white">
+
+
+<div class="fixed inset-0 -z-10 translate-x-35 hidden lg:block">
+  <img src="light source.svg" alt="Light Source" class="w-full h-full opacity-30" />
+</div>
+  <!-- ستاره‌ها (بدون انیمیشن) -->
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute top-[20%] left-[30%] w-1 h-1 bg-green-300 rounded-full"></div>
+    <div class="absolute top-[50%] left-[24%] w-1 h-1 bg-green-300 rounded-full opacity-70"></div>
+    <div class="absolute top-[46%] left-[26%] w-2 h-2 bg-green-300 rounded-full opacity-70"></div>
+    <div class="absolute top-[22%] left-[67%] w-3 h-3 bg-green-300 rounded-full opacity-80"></div>
+    <div class="absolute top-[30%] left-[72%] w-1 h-1 bg-green-300 rounded-full opacity-80"></div>
+    <img src="star.svg" alt="star" class="absolute top-[30%] left-[20%] w-7 h-7 rotate-100">
+    <img src="star.svg" alt="star" class="absolute top-[70%] left-[79%] w-12 h-12 rotate-120">
+    <img src="star.svg" alt="star" class="absolute top-[50%] left-[75%] w-9 h-9 rotate-70 opacity-20">
+    <img src="star.svg" alt="star" class="absolute top-[48%] left-[77%] w-5 h-5 rotate-85 opacity-20">
+    <img src="star.svg" alt="star" class="absolute top-[35%] left-[32%] w-9 h-9 rotate-70 opacity-20">
+    <img src="star.svg" alt="star" class="absolute top-[27%] left-[35%] w-5 h-5 rotate-85 opacity-20">
+  </div>
+
+  <!-- نوار بالا -->
+  <div class="absolute top-8 rounded-full p-[1px] bg-gradient-to-r from-white/10 via-white/30 to-white/10 opacity-80 w-[95%] max-w-max">
+    <nav class="bg-[#1b2230]/70 px-4 sm:px-10 py-2 rounded-full backdrop-blur-md flex flex-wrap justify-center gap-x-6 gap-y-2 text-gray-400 text-sm sm:text-lg">
+      <a href="#" class="text-white">Home</a>
+      <a href="Project/" class="hover:text-white">Projects</a>
+      <a href="Member/" class="hover:text-white">Member</a>
+      <a href="#" class="hover:text-white">Gallery</a>
+    </nav>
+  </div>
+
+
+
+  <!-- محتوای اصلی -->
+  <main class="text-center mt-20 px-4 w-full max-w-screen-sm">
+    <!-- آواتار -->
+    <div class="flex justify-center">
+      <img id="dynamicImage" src="yousof.png" alt="memoji" class="w-20 h-20 sm:w-27 sm:h-27 -mb-3.5">
+      <!-- <div class="w-20 h-20 rounded-full bg-gray-600 border-2 border-green-400"> -->
+    </div>
+    </div>
+
+    <!-- وضعیت -->
+    <div class="inline-block bg-[#0e250f] pb-[0.5px] text-sm rounded-xl bg-gradient-to-r opacity-90">
+      <div class="flex items-center justify-center px-4 sm:px-5 py-2 rounded-xl backdrop-blur-md bg-[#011709] text-gray-300">
+        <div class="mr-3 w-[9px] h-[9px] bg-green-500 rounded-full"></div>
+        FullStack developers
+      </div>
+    </div>
+
+
+    <!-- عنوان -->
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif font-semibold mt-6">
+      Welcome to <br />
+      <span class="text-white font-bold">G1 Group website</span>
+    </h1>
+
+    <!-- توضیحات -->
+    <p class="text-gray-400 mt-5 max-w-lg mx-auto text-sm sm:text-base">
+      We’re computer programmers.<br />
+      We love bringing cool, new, smart ideas to life through our projects!
+    </p>
+
+    <!-- دکمه‌ها -->
+    <div class="flex flex-col sm:flex-row justify-center mt-8 gap-4">
+      <a
+        href="admin/" class="bg-white text-gray-900 rounded-xl px-6 py-3 font-medium flex items-center justify-center gap-2 shadow-md hover:scale-105 transition w-full sm:w-auto">
+        Login Member
+      </a>
+      <a href="Project/" class="border border-gray-500 rounded-xl px-6 py-3 text-gray-300 hover:bg-gray-800 transition w-full sm:w-auto text-center">
+        Team Projects →
+      </a>
+    </div>
+  </main>
+    <script src="image-slider.js"></script>
+</body>
+
+</html>

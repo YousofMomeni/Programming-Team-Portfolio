@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Apollo Cards</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="browser@4"></script>
+
+    <script src="js/dark_mode.js"></script>
+
+    <script src="js/tabs.js"></script>
+
+    <script src="js/popup.js"></script>
+
+</head>
+
+
+
+<body class="bg-gray-50 text-gray-700">
+
+
+
+    <div class="flex min-h-screen">
+
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="w-64 bg-gray-100 flex flex-col h-screen pl-7 pr-8 relative">
+
+            <img src="image/icon/logo.svg" alt="logo-img" class="w-10 h-11 absolute top-4 left-2">
+
+            <div class="flex items-center gap-10">
+
+                <h1 class="p-6 text-xl font-bold tracking-wide"> APOLLO </h1>
+
+                <a> <img src="image/icon/menu.svg" alt="menu-img"
+
+                        class="w-6 h-6 hover:bg-gray-200 rounded-sm transition duration-400 ease-in-out">
+
+                </a>
+
+            </div>
+
+            <nav class="mt-4 space-y-1">
+
+                <a class="px-6 py-3 text-gray-600 hover:bg-gray-200 rounded-xl flex gap-3 transition duration-400 ease-in-out"
+
+                    href="#">
+
+                    <img src="image/icon/dashboard.svg" alt="doshboard-img" class="w-5 h-6"> Dashboard</a>
+
+                <a class="px-6 py-3 text-gray-600 hover:bg-gray-200 rounded-xl flex gap-3 transition duration-400 ease-in-out"
+
+                    href="Transactions.html">
+
+                    <img src="image/icon/transfer.svg" alt="transfer-img" class="w-5 h-6"> Transactions</a>
+
+                <a class="px-6 py-3 bg-purple-200 text-purple-700 rounded-xl font-medium flex gap-3 transition duration-400 ease-in-out"
+
+                    href="Payment.html">
+
+                    <img src="image/icon/tick_box.svg" alt="tick-img" class="w-5 h-6"> Payments</a>
+
+                <a class="px-6 py-3 text-gray-600 hover:bg-gray-200 rounded-xl flex gap-3 transition duration-400 ease-in-out"
+
+                    href="index.html">
+
+                    <img src="image/icon/ards.svg" alt="cards-img" class="w-5 h-6"> Cards</a>
+
+                <a class="px-6 py-3 text-gray-600 hover:bg-gray-200 rounded-xl flex gap-3 transition duration-400 ease-in-out"
+
+                    href="#">
+
+                    <img src="image/icon/infinity.svg" alt="infinite-img" class="w-5 h-6"> Credit</a>
+
+                <a class="px-6 py-3 text-gray-600 hover:bg-gray-200 rounded-xl flex gap-3 transition duration-400 ease-in-out"
+
+                    href="#">
+
+                    <img src="image/icon/settings.svg" alt="settings-img" class="w-5 h-6"> Accounts</a>
+
+            </nav>
+
+
+
+            <a href="Signup.html">
+
+                <div
+
+                    class="mt-auto m-6 p-2 flex items-center gap-3 absolute left-0 bottom-0 hover:bg-gray-200 rounded-full transition duration-400 ease-in-out">
+
+                    <div class="flex items-center justify-center w-10 h-10 bg-amber-400 rounded-full">
+
+                        <img src="image/icon/user.svg" alt="user-img" class="w-6 h-6">
+
+                    </div>
+
+                    <span class="font-medium">Mara C.</span>
+
+                    <img src="image/icon/down.svg" alt="down-img" class="w-4 h-4 brightness-60 ml-14">
+
+                </div>
+
+            </a>
+
+        </aside>
+
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="flex-1 p-7 pl-40 pr-40">
+
+
+
+            <!-- TOP BAR -->
+
+            <div class="flex justify-between items-center mb-10">
+
+
+
+                <!-- Search -->
+
+                <div class="w-96 px-4 py-2 rounded-xl border border-gray-300 flex items-senter gap-2 bg-gray-200">
+
+                    <img src="image/icon/Search.svg" alt="search-image" class="w-5 h-5">
+
+                    <input type="text" placeholder="Search for anything..." class="w-full" />
+
+                </div>
+
+
+
+                <!-- Buttons -->
+
+                <div class="flex items-center gap-4 z-10">
+
+                    <!-- DARK MODE -->
+
+                    <label class="switch">
+
+                        <input id="input" type="checkbox" />
+
+                        <div class="slider round">
+
+                            <div class="sun-moon">
+
+                                <svg id="moon-dot-1" class="moon-dot" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="moon-dot-2" class="moon-dot" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="moon-dot-3" class="moon-dot" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="light-ray-1" class="light-ray" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="light-ray-2" class="light-ray" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="light-ray-3" class="light-ray" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+
+
+                                <svg id="cloud-1" class="cloud-dark" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="cloud-2" class="cloud-dark" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="cloud-3" class="cloud-dark" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="cloud-4" class="cloud-light" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="cloud-5" class="cloud-light" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                                <svg id="cloud-6" class="cloud-light" viewBox="0 0 100 100">
+
+                                    <circle cx="50" cy="50" r="50"></circle>
+
+                                </svg>
+
+                            </div>
+
+                            <div class="stars">
+
+                                <svg id="star-1" class="star" viewBox="0 0 20 20">
+
+                                    <path
+
+                                        d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+
+                                    </path>
+
+                                </svg>
+
+                                <svg id="star-2" class="star" viewBox="0 0 20 20">
+
+                                    <path
+
+                                        d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+
+                                    </path>
+
+                                </svg>
+
+                                <svg id="star-3" class="star" viewBox="0 0 20 20">
+
+                                    <path
+
+                                        d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+
+                                    </path>
+
+                                </svg>
+
+                                <svg id="star-4" class="star" viewBox="0 0 20 20">
+
+                                    <path
+
+                                        d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+
+                                    </path>
+
+                                </svg>
+
+                            </div>
+
+                        </div>
+
+                    </label>
+
+                    <!-- Popup -->
+
+                    <div class="relative">
+
+                        <button id="toggleBtn"
+
+                            class="bg-purple-600 text-white px-5 py-2 rounded-full font-medium flex items-center gap-1.5 hover:bg-purple-700 transition duration-400 ease-in-out">
+
+                            Move Money
+
+                            <img id="arrowIcon" src="image/icon/down.svg" alt="down-img"
+
+                                class="w-4 h-4 transition-transform duration-300">
+
+                        </button>
+
+                        <div id="popupMenu" class="absolute w-55 right-1 mt-2 bg-white shadow rounded-lg pb-3 hidden ">
+
+                            <!-- btn_1 -->
+
+                            <button class="flex items-center pl-5 w-full mt-3 hover:bg-gray-100 hover:rounded-sm">
+
+                                <img src="image/icon/right.svg" alt="send-img" class="w-5 h-5">
+
+                                <div class="flex flex-col text-left pl-3 pb-1">
+
+                                    <span class="text-[14px] font-semibold">Send</span>
+
+                                    <span class="text-[11.5px] font-normal text-gray-400">Send someone money</span>
+
+                                </div>
+
+                            </button>
+
+                            <!-- btn_2 -->
+
+                            <button class="flex items-center pl-5 w-full mt-3 hover:bg-gray-100 hover:rounded-sm ">
+
+                                <img src="image/icon/left.svg" alt="send-img" class="w-5 h-5">
+
+                                <div class="flex flex-col text-left pl-3 pb-1">
+
+                                    <span class="text-[14px] font-semibold">Receive</span>
+
+                                    <span class="text-[11.5px] font-normal text-gray-400">Add or recaive funds</span>
+
+                            </button>
+
+                            <!-- btn_3 -->
+
+                            <button class="flex items-center pl-5 w-full mt-3 hover:bg-gray-100 hover:rounded-sm ">
+
+                                <img src="image/icon/debit_card.svg" alt="send-img" class="w-5 h-5">
+
+                                <div class="flex flex-col text-left pl-3 pb-1">
+
+                                    <span class="text-[14px] font-semibold">Cards</span>
+
+                                    <span class="text-[11.5px] font-normal text-gray-400">Manage your cards</span>
+
+                            </button>
+
+                            <!-- btn_3 -->
+
+                            <button class="flex items-center pl-5 w-full mt-3 hover:bg-gray-100 hover:rounded-sm ">
+
+                                <img src="image/icon/wallet.svg" alt="send-img" class="w-5 h-5">
+
+                                <div class="flex flex-col text-left pl-3 pb-1">
+
+                                    <span class="text-[14px] font-semibold">Accounts</span>
+
+                                    <span class="text-[11.5px] font-normal text-gray-400">Manage your accounts</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- header -->
+
+            <div class="flex items-center gap-2 mb-6 relative">
+
+                <h1 class="text-3xl font-semibold">Payment</h1>
+
+                <button
+
+                    class="px-5 py-2.5 rounded-full bg-gray-200 flex item-center gap-1.5 font-medium absolute right-51">
+
+                    <img src="image/icon/sent.svg" alt="filter-img" class="w-5 h-6">
+
+                    New Payment
+
+                </button>
+
+                <button
+
+                    class="px-5 py-2.5 rounded-full bg-gray-200 flex item-center gap-1.5 font-medium absolute right-2">
+
+                    <img src="image/icon/message.svg" alt="plus-img" class="w-5 h-6">
+
+                    Request Payment
+
+                </button>
+
+            </div>
+
+
+
+            <!-- tabs -->
+
+            <div class="border-b border-gray-200">
+
+                <nav class="flex gap-8">
+
+                    <button data-tab="outgoing"
+
+                        class="tab-btn pb-2 border-b-2 border-purple-600 text-purple-600 font-medium text-sm hover:text-gray-700 transition duration-400 ease-in-out">
+
+                        Outgoing
+
+                    </button>
+
+
+
+                    <button data-tab="incoming"
+
+                        class="tab-btn pb-2 border-b-2 border-transparent text-gray-500 text-sm hover:text-gray-700 transition duration-400 ease-in-out">
+
+                        Incoming
+
+                    </button>
+
+
+
+                    <button data-tab="recipients"
+
+                        class="tab-btn pb-2 border-b-2 border-transparent text-gray-500 text-sm hover:text-gray-700 transition duration-400 ease-in-out">
+
+                        Recipients
+
+                    </button>
+
+                </nav>
+
+            </div>
+
+
+
+
+
+            <!-- tab_1 -->
+
+            <div id="outgoing" class="tab-content mt-4">
+
+                <span class="font-semibold text-lg mb-4"> Needs approval </span>
+
+                <div class="w-screen-min h-30 bg-gray-200 flex flex-col items-center justify-center mt-3">
+
+                    <h3 class="font-medium mb-2"> No pending approvals </h3>
+
+                    <p class="text-[14px] text-gray-500"> Yo have payment approvals. Please come back later.</p>
+
+                </div>
+
+                <p class="font-semibold text-lg mt-8"> Scheduled </p>
+
+                <!-- table -->
+
+                <div>
+
+                    <table class="bg- rounded-xl p-6 w-full">
+
+                        <!-- Row 1 -->
+
+                        <tr class="border-b border-gray-200 ">
+
+                            <td class="pr-100">
+
+                                <div class="flex items-center gap-2 mt-3 pt-2 mb-6">
+
+                                    <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                                        <img src="image/icon/airbnb.svg" alt="airbnb-img" class="w-5 h-5">
+
+                                    </div>
+
+                                    <span class="text-gray-600 text-sm"> Airbnb </span>
+
+                                </div>
+
+                            </td>
+
+                            <td class="font-semibold text-sm pr-5">$387.56</td>
+
+                            <td class="text-gray-400 text-sm pr-8">Oct 8, 2022</td>
+
+                            <td>
+
+                                <span class="px-5.5 py-2 text-[14px] bg-gray-200 text-gray-600 rounded-full">
+
+                                    Cancel
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <span class="px-5.5 py-2 text-[14px] bg-gray-200 text-gray-600 rounded-full">
+
+                                    Pay Now
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                        <!-- Row 2 -->
+
+                        <tr class="border-b border-gray-200 ">
+
+                            <td class="pr-100">
+
+                                <div class="flex items-center gap-2 mt-3 pt-2 mb-6">
+
+                                    <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                                        <img src="image/icon/t-mobile.png" alt="t-mobile-img" class="w-5 h-5">
+
+                                    </div>
+
+                                    <span class="text-gray-600 text-sm"> T-Mobile </span>
+
+                                </div>
+
+                            </td>
+
+                            <td class="font-semibold text-sm pr-5">$800.00</td>
+
+                            <td class="text-gray-400 text-sm pr-8">Oct 15, 2022</td>
+
+                            <td>
+
+                                <span class="px-5.5 py-2 text-[14px] bg-gray-200 text-gray-600 rounded-full">
+
+                                    Cancel
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <span class="px-5.5 py-2 text-[14px] bg-gray-200 text-gray-600 rounded-full">
+
+                                    Pay Now
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                        <!-- Row 3 -->
+
+                        <tr class="border-b border-gray-200 ">
+
+                            <td class="pr-100">
+
+                                <div class="flex items-center gap-2 mt-3 pt-2 mb-6">
+
+                                    <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                                        <img src="image/icon/dropbox.svg" alt="dropbox-img" class="w-5 h-5">
+
+                                    </div>
+
+                                    <span class="text-gray-600 text-sm"> Dropbox </span>
+
+                                </div>
+
+                            </td>
+
+                            <td class="font-semibold text-sm pr-5">$29.99</td>
+
+                            <td class="text-gray-400 text-sm pr-8">Oct 20, 2022</td>
+
+                            <td>
+
+                                <span class="px-5.5 py-2 text-[14px] bg-gray-200 text-gray-600 rounded-full">
+
+                                    Cancel
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <span class="px-5.5 py-2 text-[14px] bg-gray-200 text-gray-600 rounded-full">
+
+                                    Pay Now
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                    </table>
+
+                </div>
+
+
+
+            </div>
+
+            <!-- tab_2 -->
+
+            <div id="incoming" class="tab-content mt-4 hidden">
+
+                <span class="font-semibold text-lg mb-4"> Payment requests </span>
+
+                <!-- table -->
+
+                <div class="ml-4">
+
+                    <table class="bg- rounded-xl p-6 w-full mt-8">
+
+                        <!-- Header -->
+
+                        <thead>
+
+                            <tr class="text-gray-400 text-sm text-left">
+
+                                <th class="pb-3">Created</th>
+
+                                <th class="pb-3">Contact</th>
+
+                                <th class="pb-3">Amount</th>
+
+                                <th class="pb-3">Account</th>
+
+                                <th class="pb-3">Status</th>
+
+                                <th class="pb-3">Actions</th>
+
+                            </tr>
+
+                        </thead>
+
+
+
+                        <tbody>
+
+                            <!-- Row 1 -->
+
+                            <tr>
+
+                                <td class="text-sm pr-15">Sep 15, 2022</td>
+
+                                <td>
+
+                                    <div class="flex items-center gap-2 pt-2 mb-3 mr-45">
+
+                                        <div
+
+                                            class="w-10 h-10 bg-purple-300 rounded-full flex items-center justify-center">
+
+                                            <img src="image/icon/user1.png" alt="airbnb-img"
+
+                                                class="w-10 h-10 rounded-full">
+
+                                        </div>
+
+                                        <span class="text-gray-600 text-sm"> Yosof.M </span>
+
+                                    </div>
+
+                                </td>
+
+                                <td class="font-semibold text-sm">$575.00</td>
+
+                                <td class="text-gray-400 text-sm">xxx4565494</td>
+
+                                <td>
+
+                                    <span class="pr-3 pl-3 py-2 text-[14px] bg-blue-100 text-blue-600 rounded-full">
+
+                                        Sent
+
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="pl-1 text-[14px] text-gray-400">
+
+                                        Cancel
+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Row 2 -->
+
+                            <tr>
+
+                                <td class="text-sm">Sep 5, 2022</td>
+
+                                <td class="pr-">
+
+                                    <div class="flex items-center gap-2 mt-3 pt-2 mb-3">
+
+                                        <div
+
+                                            class="w-10 h-10 bg-yellow-300 rounded-full flex items-center justify-center">
+
+                                            <img src="image/icon/user2.png" alt="t-mobile-img"
+
+                                                class="w-10 h-10 rounded-full">
+
+                                        </div>
+
+                                        <span class="text-gray-600 text-sm"> Kourosh.V </span>
+
+                                    </div>
+
+                                </td>
+
+                                <td class="font-semibold text-sm pr-">$1300.00</td>
+
+                                <td class="text-gray-400 text-sm pr-">xxx4565494</td>
+
+                                <td>
+
+                                    <span class="pr-3 pl-3 py-2 text-[14px] bg-purple-200 text-purple-700 rounded-full">
+
+                                        Opened
+
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="pl-1 text-[14px] text-gray-400">
+
+                                        Cancel
+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Row 3 -->
+
+                            <tr>
+
+                                <td class="text-sm pr-">Sep 15, 2022</td>
+
+                                <td class="pr-">
+
+                                    <div class="flex items-center gap-2 mt-3 pt-2 mb-3">
+
+                                        <div
+
+                                            class="w-10 h-10 bg-cyan-300 rounded-full flex items-center justify-center">
+
+                                            <img src="image/icon/user3.png" alt="dropbox-img"
+
+                                                class="w-10 h-10 rounded-full">
+
+                                        </div>
+
+                                        <span class="text-gray-600 text-sm"> Amir.Y </span>
+
+                                    </div>
+
+                                </td>
+
+                                <td class="font-semibold text-sm pr-">$280.00</td>
+
+                                <td class="text-gray-400 text-sm pr-">xxx4565494</td>
+
+                                <td>
+
+                                    <span class="pr-3 pl-3 py-2 text-[14px] bg-green-200 text-green-700 rounded-full">
+
+                                        In Progress
+
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="pl-1 text-[14px] text-gray-400">
+
+                                        Cancel
+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+
+            </div>
+
+            <!-- tab_3 -->
+
+            <div id="recipients" class="tab-content mt-4 hidden">
+
+                <span class="font-semibold text-lg mb-4"> Recipients </span>
+
+                <div class="flex flex-wrap w-full">
+
+                    <!-- box_1 -->
+
+                    <div
+
+                        class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mr-[2%] mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/airbnb.svg" alt="airbnb-img" class="w-5 h-5">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Airbnb</span>
+
+                            <span class="text-xs font-normal text-gray-400">Send someone money</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_2 -->
+
+                    <div
+
+                        class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mr-[2%] mt-5">
+
+                        <div class="w-10 h-10 bg-red-400 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/niga.png" alt="airbnb-img" class="w-10 h-10 rounded-full">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Mike Wilson</span>
+
+                            <span class="text-xs font-normal text-gray-400">Freelance worker</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_3 -->
+
+                    <div class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/t-mobile.png" alt="t-mobile-img" class="w-5 h-5">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Mike Wilson</span>
+
+                            <span class="text-xs font-normal text-gray-400">Freelance worker</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_4 -->
+
+                    <div
+
+                        class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mr-[2%] mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/dropbox.svg" alt="airbnb-img" class="w-5 h-5">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Dropbox</span>
+
+                            <span class="text-xs font-normal text-gray-400">Software company</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_5 -->
+
+                    <div
+
+                        class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mr-[2%] mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <div class="flex items-center justify-center w-5 h-5 bg-green-600 rounded-full">
+
+                                <img src="image/icon/evergreen.svg" alt="airbnb-img" class="w-3 h-3">
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Evergreen</span>
+
+                            <span class="text-xs font-normal text-gray-400">Software company</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_6 -->
+
+                    <div class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/figma.svg" alt="t-mobile-img" class="w-5 h-5">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Figma</span>
+
+                            <span class="text-xs font-normal text-gray-400">Software company</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_7 -->
+
+                    <div
+
+                        class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mr-[2%] mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/amazon.svg" alt="airbnb-img" class="w-5 h-5">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Amazon</span>
+
+                            <span class="text-xs font-normal text-gray-400">Commerce company</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- box_8 -->
+
+                    <div
+
+                        class="flex items-center w-[32%] border rounded-md border-gray-300 pl-3 pt-4 pb-4 mr-[2%] mt-5">
+
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+
+                            <img src="image/icon/gitlab.svg" alt="airbnb-img" class="w-5 h-5">
+
+                        </div>
+
+                        <div class="flex flex-col text-left pl-3">
+
+                            <span class="text-sm font-semibold">Gitlab</span>
+
+                            <span class="text-xs font-normal text-gray-400">Software company</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+        </main>
+
+    </div>
+
+
+
+</body>
+
+
+
+</html>

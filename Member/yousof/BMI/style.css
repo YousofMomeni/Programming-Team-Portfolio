@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('fonts/Vazirmatn-SemiBold.woff2') format('woff2'),
+       url('fonts/Vazirmatn-SemiBold.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+body {
+  font-family: 'Vazirmatn', Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.5;
+}
